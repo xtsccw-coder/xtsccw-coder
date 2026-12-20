@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="226" viewBox="0 0 1120 226" role="img" aria-labelledby="title desc">
+  <title id="title">xtsccw-coder</title>
+  <desc id="desc">AI 协作与信息整理。三条轨道环绕同一颗星。</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#09192c"/><stop offset="1" stop-color="#103749"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#52edcd" stop-opacity=".28"/><stop offset="1" stop-color="#52edcd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#b3e9fb" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="226" rx="20" fill="url(#night)"/>
+  <rect width="1120" height="226" rx="20" fill="url(#dots)"/>
+  <g transform="translate(868 113)">
+    <circle r="109" fill="url(#halo)"/>
+    <g fill="none" stroke-width="2">
+      <ellipse rx="193" ry="62" transform="rotate(-17)" stroke="#67e6ca"/>
+      <ellipse rx="154" ry="59" transform="rotate(22)" stroke="#8fafff"/>
+      <ellipse rx="105" ry="49" transform="rotate(-56)" stroke="#b7e6f6" opacity=".8"/>
+    </g>
+    <circle cx="-184.57" cy="56.43" r="8" fill="#67e6ca"/>
+    <circle cx="142.8" cy="57.69" r="8" fill="#9abaFF"/>
+    <circle cx="58.72" cy="-87.05" r="7" fill="#ffd07f"/>
+    <path d="M0 -27 Q3 -4 27 0 Q3 4 0 27 Q-3 4 -27 0 Q-3 -4 0 -27Z" fill="#effffc"/>
+  </g>
+  <path d="M60 46h57" stroke="#67e6ca" stroke-width="5" stroke-linecap="round"/>
+  <text x="56" y="120" font-family="Consolas,monospace" font-size="65" font-weight="700" fill="#f2f9ff" letter-spacing="-2">xtsccw-coder</text>
+  <text x="60" y="175" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="29" fill="#a4e3e3">AI 协作与信息整理</text>
+</svg>
