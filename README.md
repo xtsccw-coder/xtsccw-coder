@@ -1,15 +1,31 @@
-![xtsccw-coder · AI 协作与信息整理](./profile.svg)
+![xtsccw-coder · 做几件省心的 AI 小工具](./profile.svg)
 
-我在做两件事。让不同的 AI 一起讨论一个问题，也让读者能沿着一份简报找到原始资料。
+你好，我在做几件用得上的 AI 小工具。它们都有 Windows 版，可以免费下载，也都能先看示例再决定要不要用。
 
-## 从这里开始
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/xtsccw-coder/gosanke"><img src="./assets/gosanke.png" alt="gosanke 的讨论界面"></a>
+<h3><a href="https://github.com/xtsccw-coder/gosanke">gosanke</a></h3>
+<b>让几个 AI 一起商量</b><br>
+先各答各的，再互相挑错，最后投票给你一份结论。<br><br>
+<a href="https://github.com/xtsccw-coder/gosanke/releases/latest">下载</a> · <a href="https://xtsccw-coder.github.io/gosanke/">官网</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/xtsccw-coder/evidence-orbit"><img src="./assets/evidence-orbit.png" alt="证据轨道的阅读界面"></a>
+<h3><a href="https://github.com/xtsccw-coder/evidence-orbit">证据轨道</a></h3>
+<b>把想看的资料放在一页</b><br>
+新闻、论文和开源项目一起找，每条都能点回原文。<br><br>
+<a href="https://github.com/xtsccw-coder/evidence-orbit/releases/latest">下载</a> · <a href="https://xtsccw-coder.github.io/evidence-orbit/demo.html">在线试用</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/xtsccw-coder/optiscout"><img src="./assets/optiscout.png" alt="optiscout 的建议界面"></a>
+<h3><a href="https://github.com/xtsccw-coder/optiscout">optiscout</a></h3>
+<b>看看代码哪里值得改</b><br>
+找出问题和现成的替代方案，你点头才会改。<br><br>
+<a href="https://github.com/xtsccw-coder/optiscout/releases/latest">下载</a> · <a href="https://github.com/xtsccw-coder/optiscout/blob/main/docs/usage.md">使用手册</a>
+</td>
+</tr>
+</table>
 
-| 项目 | 能帮你做什么 |
-| --- | --- |
-| **[AI 讨论助手 · gosanke](https://github.com/xtsccw-coder/gosanke)** | 让几位 AI 各自提案、互相评审，再把结论和分歧整理成一份报告。Windows 上可以先看离线演示，无需 API 密钥。 |
-| **[证据轨道 · Evidence Orbit](https://github.com/xtsccw-coder/evidence-orbit)** | 把公开资料整理成中文简报，保留来源，方便逐条核对。 |
-| **[极轨速览 · Orbit Digest](https://github.com/xtsccw-coder/orbit-digest)** | 阅读全球早报、地区追踪和技术专题。 |
-
-**想试试 AI 讨论？** [下载 gosanke 最新版](https://github.com/xtsccw-coder/gosanke/releases/latest)，打开「上手指南 → 看一次免费演示」。两位模拟成员会讨论书店改价后，怎样在一分钟内更新网页。
-
-发现问题或有新想法，欢迎到对应项目的 Issues 留言。请先删掉密钥和私人信息。
+用着不顺手，或者有新点子，欢迎到对应项目的 Issues 里告诉我。发之前记得删掉密钥和隐私。
